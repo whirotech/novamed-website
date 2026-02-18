@@ -1,0 +1,5 @@
+{
+  "name": "NovaMed Istanbul Hospital",
+  "description": "Advanced Care. Human Touch. NovaMed Istanbul Hospital provides world-class medical services with state-of-the-art technology and compassionate care.",
+  "requestFramePermissions": ["geolocation"]
+}

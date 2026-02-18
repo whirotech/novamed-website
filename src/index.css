@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0A2E52;
+  --color-navy-light: #1A4A7A;
+  --color-navy-dark: #061D35;
+  
+  --color-teal: #00C2CB;
+  --color-teal-light: #33D1D9;
+  --color-teal-dark: #009BA3;
+  
+  --color-crimson: #E8413D;
+  --color-crimson-light: #ED6B68;
+  --color-crimson-dark: #C0322F;
+  
+  --color-neutral-light: #F4F7FC;
+  --color-neutral: #E8EEF6;
+  --color-neutral-dark: #1A1A2E;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+  --radius-section: 24px;
+
+  --shadow-card: 0 8px 40px rgba(10, 46, 82, 0.12);
+  --shadow-hover: 0 20px 60px rgba(10, 46, 82, 0.22);
+  --shadow-glass: 0 4px 24px rgba(10, 46, 82, 0.08);
+}
+
+@layer base {
+  body {
+    @apply font-sans text-navy bg-white;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .btn-primary {
+    @apply bg-teal hover:bg-teal-dark text-white px-6 py-3 rounded-pill font-semibold transition-all duration-300 shadow-md hover:shadow-lg active:scale-95;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-teal text-teal hover:bg-teal hover:text-white px-6 py-3 rounded-pill font-semibold transition-all duration-300 active:scale-95;
+  }
+
+  .btn-navy {
+    @apply bg-navy hover:bg-navy-light text-white px-6 py-3 rounded-pill font-semibold transition-all duration-300 shadow-md hover:shadow-lg active:scale-95;
+  }
+}
