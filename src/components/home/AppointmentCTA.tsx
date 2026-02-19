@@ -55,7 +55,7 @@ export default function AppointmentCTA() {
                 </div>
                 <div>
                   <p className="text-xs font-bold text-navy/40 uppercase tracking-widest mb-1">Toll-Free Appointment Line</p>
-                  <a href="tel:08002668263" className="text-2xl font-serif font-bold text-navy hover:text-teal transition-colors">0800 266 8263</a>
+                  <a href="tel:+16824623774" className="text-2xl font-serif font-bold text-navy hover:text-teal transition-colors">+1 682-462-3774</a>
                 </div>
               </motion.div>
 
@@ -71,7 +71,7 @@ export default function AppointmentCTA() {
                 </div>
                 <div>
                   <p className="text-xs font-bold text-navy/40 uppercase tracking-widest mb-1">International Patients</p>
-                  <a href="tel:+902124448663" className="text-2xl font-serif font-bold text-navy hover:text-teal transition-colors">+90 212 444 86 63</a>
+                  <a href="tel:+16824623774" className="text-2xl font-serif font-bold text-navy hover:text-teal transition-colors">+1 682-462-3774</a>
                 </div>
               </motion.div>
             </div>

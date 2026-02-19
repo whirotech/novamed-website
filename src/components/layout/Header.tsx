@@ -40,9 +40,9 @@ export default function Header() {
       )}>
         <div className="container-custom flex justify-between items-center text-sm">
           <div className="flex items-center space-x-6">
-            <a href="tel:08002668263" className="flex items-center hover:text-teal transition-colors">
+            <a href="tel:+16824623774" className="flex items-center hover:text-teal transition-colors">
               <Phone size={14} className="mr-2" />
-              <span>0800 266 8263</span>
+              <span>+1 682-462-3774</span>
             </a>
             <a href="mailto:info@novamed-istanbul.online" className="hidden sm:flex items-center hover:text-teal transition-colors">
               <Mail size={14} className="mr-2" />

@@ -55,7 +55,7 @@ export const faqs: FAQ[] = [
   {
     id: 1,
     question: "How can I book an appointment?",
-    answer: "You can book an appointment through our website's online form, via WhatsApp, or by calling our toll-free number 0800 266 8263. Our international patients can also reach us at +90 212 444 86 63."
+    answer: "You can book an appointment through our website's online form, via WhatsApp, or by calling our toll-free number +1 682-462-3774. Our international patients can also reach us at +1 682-462-3774."
   },
   {
     id: 2,

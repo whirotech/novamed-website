@@ -57,8 +57,8 @@ export default function Contact() {
                     </div>
                     <div>
                       <h4 className="font-serif font-bold text-navy mb-1">Phone</h4>
-                      <p className="text-sm text-navy/60">0800 266 8263</p>
-                      <p className="text-sm text-navy/60">+90 212 444 86 63</p>
+                      <p className="text-sm text-navy/60">+1 682-462-3774</p>
+                      <p className="text-sm text-navy/60">+1 682-462-3774</p>
                     </div>
                   </div>
                   <div className="flex items-start">
