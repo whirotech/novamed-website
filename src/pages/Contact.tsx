@@ -75,13 +75,22 @@ export default function Contact() {
 
                 <div className="space-y-6">
                   <div className="flex items-start">
-                    <div className="w-10 h-10 bg-teal/10 text-teal rounded-full flex items-center justify-center mr-4 shrink-0">
+                    <div className="w-10 h-10 bg-teal/10 text-teal rounded-full flex items-center justify-center mr-4 shrink-0 mt-0.5">
                       <MapPin size={20} />
                     </div>
-                    <div>
-                      <h4 className="font-serif font-bold text-navy mb-1">Location</h4>
-                      <p className="text-sm text-navy/60">Büyükdere Cad. No. 185</p>
-                      <p className="text-sm text-navy/60">Astoria Tower B, Şişli</p>
+                    <div className="space-y-3">
+                      <div>
+                        <h4 className="font-serif font-bold text-navy mb-0.5 text-base">Istanbul HQ & Hospital</h4>
+                        <p className="text-xs text-navy/60">Büyükdere Cad. No. 185, Astoria Tower B, Şişli, Istanbul</p>
+                      </div>
+                      <div className="pt-2 border-t border-navy/5">
+                        <h4 className="font-serif font-bold text-navy mb-0.5 text-xs uppercase tracking-wider text-teal">Oslo Office</h4>
+                        <p className="text-xs text-navy/60">Dronning Eufemias gate 10–12, 0191 Oslo, Norway</p>
+                      </div>
+                      <div className="pt-2 border-t border-navy/5">
+                        <h4 className="font-serif font-bold text-navy mb-0.5 text-xs uppercase tracking-wider text-teal">London Office</h4>
+                        <p className="text-xs text-navy/60">64 Wood Street, Barbican, London EC2V 7QR, United Kingdom</p>
+                      </div>
                     </div>
                   </div>
                   <div className="flex items-start">
@@ -119,22 +128,61 @@ export default function Contact() {
         </div>
       </section>
 
-      {/* Map Section */}
-      <section className="h-[500px] w-full bg-neutral-light relative">
-        <div className="absolute inset-0 flex items-center justify-center">
-          <div className="text-center">
-            <MapPin className="text-teal mx-auto mb-4" size={48} />
-            <h3 className="text-2xl font-serif font-bold text-navy mb-2">Find Us in Istanbul</h3>
-            <p className="text-navy/60 max-w-md mx-auto">
-              We are located in the Astoria Towers, right in the heart of Istanbul's financial district, easily accessible by metro and road.
+      {/* Global Locations Section */}
+      <section className="py-20 bg-neutral-light border-t border-navy/5">
+        <div className="container-custom">
+          <div className="text-center max-w-2xl mx-auto mb-16">
+            <MapPin className="text-teal mx-auto mb-4" size={40} />
+            <h3 className="text-3xl font-serif font-bold text-navy mb-3">Our Global Locations</h3>
+            <p className="text-navy/60">
+              Visit us at our primary hospital in Istanbul or connect with our international representative offices in Oslo and London.
             </p>
-            <div className="mt-8 bg-white p-2 rounded-2xl shadow-lg inline-block overflow-hidden">
-              <img 
-                src="https://picsum.photos/seed/istanbul-map/800/400" 
-                alt="Map Placeholder" 
-                className="rounded-xl"
-                referrerPolicy="no-referrer"
-              />
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Istanbul HQ */}
+            <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5 hover:shadow-md transition-shadow">
+              <div className="w-12 h-12 bg-teal/10 text-teal rounded-xl flex items-center justify-center mb-6">
+                <MapPin size={24} />
+              </div>
+              <span className="text-xs font-bold text-teal uppercase tracking-widest block mb-1">Main Hospital & HQ</span>
+              <h4 className="text-xl font-serif font-bold text-navy mb-3">Istanbul, Türkiye</h4>
+              <p className="text-sm text-navy/70 leading-relaxed mb-4">
+                Büyükdere Caddesi No. 185, Astoria Tower B, Floor 14, 34394 Şişli / Istanbul, Türkiye
+              </p>
+              <div className="text-xs text-navy/50 pt-3 border-t border-navy/5">
+                Full Clinical & Surgical Services
+              </div>
+            </div>
+
+            {/* Oslo Office */}
+            <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5 hover:shadow-md transition-shadow">
+              <div className="w-12 h-12 bg-teal/10 text-teal rounded-xl flex items-center justify-center mb-6">
+                <Globe size={24} />
+              </div>
+              <span className="text-xs font-bold text-teal uppercase tracking-widest block mb-1">Representative Office</span>
+              <h4 className="text-xl font-serif font-bold text-navy mb-3">Oslo, Norway</h4>
+              <p className="text-sm text-navy/70 leading-relaxed mb-4">
+                Dronning Eufemias gate 10–12, 0191 Oslo, Norway
+              </p>
+              <div className="text-xs text-navy/50 pt-3 border-t border-navy/5">
+                Nordic Patient Consultation & Support
+              </div>
+            </div>
+
+            {/* London Office */}
+            <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5 hover:shadow-md transition-shadow">
+              <div className="w-12 h-12 bg-teal/10 text-teal rounded-xl flex items-center justify-center mb-6">
+                <Globe size={24} />
+              </div>
+              <span className="text-xs font-bold text-teal uppercase tracking-widest block mb-1">Representative Office</span>
+              <h4 className="text-xl font-serif font-bold text-navy mb-3">London, United Kingdom</h4>
+              <p className="text-sm text-navy/70 leading-relaxed mb-4">
+                64 Wood Street, Barbican, London EC2V 7QR, United Kingdom
+              </p>
+              <div className="text-xs text-navy/50 pt-3 border-t border-navy/5">
+                UK & Western Europe Desk
+              </div>
             </div>
           </div>
         </div>
